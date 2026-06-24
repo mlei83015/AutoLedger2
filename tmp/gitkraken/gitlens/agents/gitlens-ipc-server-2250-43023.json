@@ -1,0 +1,9 @@
+{
+  "token": "e9a3cbdf-f8bf-4061-8c27-5e8a2a0f7ed8",
+  "address": "http://127.0.0.1:43023",
+  "port": 43023,
+  "workspacePaths": [
+    "/workspaces/AutoLedger2"
+  ],
+  "createdAt": "2026-06-24T04:40:40.731Z"
+}

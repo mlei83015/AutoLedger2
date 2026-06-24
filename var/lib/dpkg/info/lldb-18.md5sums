@@ -1,0 +1,8 @@
+199b03aeee638d0e1b074af10019ace6  usr/lib/llvm-18/bin/lldb
+9eac977eec6081e129780d14bf972a75  usr/lib/llvm-18/bin/lldb-argdumper
+48e57c499dd0acd67201a36ea9a4f2ea  usr/lib/llvm-18/bin/lldb-dap
+005c987ad23df9bea1152490d3167455  usr/lib/llvm-18/bin/lldb-instr
+5424e35d08d23d42e881d56eb7a8cbb2  usr/lib/llvm-18/bin/lldb-server
+ec6f7011b45cef66cfdff004963c6bb2  usr/share/doc/lldb-18/copyright
+1b85223640faed6f02b0026370191897  usr/share/lintian/overrides/lldb-18
+347f51d0f458de4f5f2c1df86bfc13ec  usr/share/man/man1/lldb-18.1.gz

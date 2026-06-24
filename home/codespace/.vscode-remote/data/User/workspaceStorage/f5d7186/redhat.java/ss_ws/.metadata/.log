@@ -1,0 +1,60 @@
+!SESSION 2026-06-24 04:39:57.545 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=21.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en
+Framework arguments:  --pipe=/tmp/lsp-15fbadbc0509be454666c29faa55aa5d.sock
+Command-line arguments:  -data /home/codespace/.vscode-remote/data/User/workspaceStorage/f5d7186/redhat.java/ss_ws --pipe=/tmp/lsp-15fbadbc0509be454666c29faa55aa5d.sock
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-06-24 04:40:05.095
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is started
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-06-24 04:40:05.119
+!MESSAGE There is no bundle org.eclipse.buildship.core.
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-06-24 04:40:05.119
+!MESSAGE There is no bundle org.eclipse.m2e.core.
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-06-24 04:40:05.126
+!MESSAGE ProjectRegistryRefreshJob finished 7ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-06-24 04:40:05.651
+!MESSAGE Main thread is waiting
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-06-24 04:40:05.812
+!MESSAGE >> initialize
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-06-24 04:40:05.820
+!MESSAGE Initializing JDT Language Server (Syntax)
+	- Version: 1.58.0-SNAPSHOT (OSGi 1.58.0.202604150653)
+	- Git Commit: 7be965c - Update release date
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-06-24 04:40:06.332
+!MESSAGE Setting /usr/local/sdkman/candidates/java/21.0.10-ms as 'JavaSE-21' environment (id:1782276006207)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-06-24 04:40:06.366
+!MESSAGE Setting /usr/local/sdkman/candidates/java/25.0.2-ms as 'JavaSE-25' environment (id:1782276006346)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-06-24 04:40:06.390
+!MESSAGE Setting java.home /usr/local/sdkman/candidates/java/25.0.2-ms as default global VM
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-06-24 04:40:06.428
+!MESSAGE JVM Runtimes changed, saving new configuration
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-06-24 04:40:06.488
+!MESSAGE Workspace initialized in 27ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-06-24 04:40:06.548
+!MESSAGE >> initialized
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-06-24 04:40:06.588
+!MESSAGE >> registerFeature 'workspace/didChangeWatchedFiles'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-06-24 04:40:06.597
+!MESSAGE >> registerFeature 'workspace/didChangeWatchedFiles'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-06-24 04:40:06.643
+!MESSAGE >> initialization job finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-06-24 04:40:06.660
+!MESSAGE >> workspace/didChangeConfiguration

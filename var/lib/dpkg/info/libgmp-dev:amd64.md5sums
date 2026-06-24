@@ -1,0 +1,10 @@
+70e8346fc2a0a87c6dd806a0e75f2dea  usr/include/gmpxx.h
+8bee8cdb249e9c5957ee867533a6ec9e  usr/include/x86_64-linux-gnu/gmp.h
+48f8e03ada0411a5127446a74d9758d1  usr/lib/x86_64-linux-gnu/libgmp.a
+582ff8e0bbb5bb82ebcce27860a20601  usr/lib/x86_64-linux-gnu/libgmpxx.a
+23d512736769eaf8d7afd23751aff917  usr/lib/x86_64-linux-gnu/pkgconfig/gmp.pc
+bb0a527dcfd25bef6c0bfc19d0311f21  usr/lib/x86_64-linux-gnu/pkgconfig/gmpxx.pc
+e76ea9e65f2eeca304a08f7b0e6b42c1  usr/share/doc/libgmp-dev/AUTHORS.gz
+4419b685c8b36160726314fa67c964fe  usr/share/doc/libgmp-dev/NEWS.gz
+d421d0e5f524ef00d56b2278124ab3e9  usr/share/doc/libgmp-dev/README
+b83aca9c3c7f257e7b9ca756fa8a6480  usr/share/doc/libgmp-dev/copyright

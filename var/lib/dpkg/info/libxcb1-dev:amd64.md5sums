@@ -1,0 +1,8 @@
+5896798b177839ece1e262284b337d54  usr/include/xcb/bigreq.h
+662cd40c94196633005242c05adfa70f  usr/include/xcb/xc_misc.h
+4a17e092fe6a6156ea9df4a8fcd2ea90  usr/include/xcb/xcb.h
+6b189b499487a1a59109bc9b9ad51f34  usr/include/xcb/xcbext.h
+8e3ea07ebf67924cd36763d2c3dc5c76  usr/include/xcb/xproto.h
+f5ea41f424e53caed4cbeb2d5e86f099  usr/lib/x86_64-linux-gnu/libxcb.a
+ff5ee998787a35b19179c18be6869526  usr/lib/x86_64-linux-gnu/pkgconfig/xcb.pc
+618ee90893b45d0d0c19d41a3a3d2e7d  usr/share/doc/libxcb1-dev/copyright

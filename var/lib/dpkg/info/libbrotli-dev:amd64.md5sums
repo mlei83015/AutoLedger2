@@ -1,0 +1,12 @@
+c973ece03855b037af7660ce09bab262  usr/include/brotli/decode.h
+4427cb791804f9f0be1981ad0b32670f  usr/include/brotli/encode.h
+2e952f12f1b80a2f69098e181d49919a  usr/include/brotli/port.h
+fd846ff8d94f0216bf2fd7b361aba916  usr/include/brotli/shared_dictionary.h
+4d772e4c18afe1d9051a92b0ea1aefab  usr/include/brotli/types.h
+7fb8d2373c4a982f18b227324c3f9b1e  usr/lib/x86_64-linux-gnu/libbrotlicommon.a
+f8f84ee79c7cd1b2ea90f04b6ae68b6b  usr/lib/x86_64-linux-gnu/libbrotlidec.a
+8d1a3a793f2980567d1300216c988e5b  usr/lib/x86_64-linux-gnu/libbrotlienc.a
+23352b1f92c3864fc4417f16c07d794d  usr/lib/x86_64-linux-gnu/pkgconfig/libbrotlicommon.pc
+787fd1e96f4567a964ba6b5be87e1cac  usr/lib/x86_64-linux-gnu/pkgconfig/libbrotlidec.pc
+92ab68cd74b4b8a45bae49de77f00cd3  usr/lib/x86_64-linux-gnu/pkgconfig/libbrotlienc.pc
+88a64abee92ba0e2810574d815fa4900  usr/share/doc/libbrotli-dev/copyright

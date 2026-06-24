@@ -1,0 +1,8 @@
+f25cec0cf31c557b16c569e1901878bd  usr/include/fontconfig/fcfreetype.h
+85e725e25bbda2c2f3ee3fdf90708faf  usr/include/fontconfig/fcprivate.h
+17b7bb38593e34c2f485be81ccab34ad  usr/include/fontconfig/fontconfig.h
+36ffb0c4edd9cc5cb7d9c86026439832  usr/lib/x86_64-linux-gnu/libfontconfig.a
+07729eea18d7a69b1bd0476b3c7f7cca  usr/lib/x86_64-linux-gnu/pkgconfig/fontconfig.pc
+4648df9e8d6215ae7dd16ce863b16967  usr/share/doc/libfontconfig-dev/copyright
+09653a472e45867beae41d1e3573499e  usr/share/gettext/its/fontconfig.its
+31b08013cfa125b62403440eaaff5124  usr/share/gettext/its/fontconfig.loc

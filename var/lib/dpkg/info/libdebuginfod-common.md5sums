@@ -1,0 +1,5 @@
+edd40a22d9eb2912b9fc39050dcce4d5  usr/share/doc/libdebuginfod-common/changelog.Debian.gz
+fe1342fa848b9aff6b7f7be84dd73192  usr/share/doc/libdebuginfod-common/copyright
+00122dbb9f213a88cce34e90dc5572ac  usr/share/libdebuginfod-common/debuginfod.csh
+6303f974f0819a509dd5677fde1c8ab3  usr/share/libdebuginfod-common/debuginfod.sh
+79297df9a4897a121989ecf0bf9e6257  usr/share/man/man7/debuginfod-client-config.7.gz

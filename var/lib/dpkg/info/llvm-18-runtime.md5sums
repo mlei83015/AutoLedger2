@@ -1,0 +1,7 @@
+d3c92540e664510ef943394441cefea4  usr/lib/binfmt.d/llvm-18-runtime.binfmt.conf
+98618667193e3276b417a59d18fc7f32  usr/lib/llvm-18/bin/lli
+685ddf8d6cb2dfc337423929a683ee90  usr/lib/llvm-18/bin/lli-child-target
+70e0addaceaeb7826870bcc00ac878b0  usr/share/binfmts/llvm-18-runtime.binfmt
+ec6f7011b45cef66cfdff004963c6bb2  usr/share/doc/llvm-18-runtime/copyright
+6048f9cecc58fbe5bce2e74e11307964  usr/share/lintian/overrides/llvm-18-runtime
+94bbc4ace6d9372398311bef4be8db1b  usr/share/man/man1/lli-18.1.gz

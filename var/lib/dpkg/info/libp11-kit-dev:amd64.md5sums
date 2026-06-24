@@ -1,0 +1,10 @@
+7e2b1d64c33d02939fd368fac53c2220  usr/include/p11-kit-1/p11-kit/deprecated.h
+bd6b9d1f874fd0daa2463be183513499  usr/include/p11-kit-1/p11-kit/iter.h
+0cc905b2f60b50f38fa0fb9d9944e616  usr/include/p11-kit-1/p11-kit/p11-kit.h
+d7a93e61cfa05e9a8081d0826b12b0d4  usr/include/p11-kit-1/p11-kit/pin.h
+3de274b20d80e783dc402e97e215857a  usr/include/p11-kit-1/p11-kit/pkcs11.h
+ba758d2bfc793711aa7ca7dd9b7e8af1  usr/include/p11-kit-1/p11-kit/pkcs11x.h
+d0b4678e7f111b3804b04043fbaf1135  usr/include/p11-kit-1/p11-kit/remote.h
+578e768210eb055571206259643d320c  usr/include/p11-kit-1/p11-kit/uri.h
+8bea56e37ff08497a65038b37c7f99dd  usr/lib/x86_64-linux-gnu/pkgconfig/p11-kit-1.pc
+87dbfdf67e13511b8931b6dcbf71803e  usr/share/doc/libp11-kit-dev/copyright

@@ -1,0 +1,158 @@
+2026-06-24 04:38:51.591 [trace] Remote configuration data at /home/codespace/.vscode-remote
+2026-06-24 04:38:51.593 [trace] process arguments: {"_":[],"host":"127.0.0.1","port":"0","connection-token-file":"/home/codespace/.vscode-remote/data/Machine/.connection-token-fcf604774b9f2674b473065736ee75077e256353","without-connection-token":false,"disable-websocket-compression":false,"print-startup-performance":false,"print-ip-address":false,"accept-server-license-terms":true,"server-data-dir":"/home/codespace/.vscode-remote","enable-smoke-test-driver":false,"disable-telemetry":false,"disable-experiments":false,"disable-workspace-trust":false,"log":["trace"],"force-disable-user-env":true,"enable-sync":false,"use-test-resolver":false,"extensions-download-dir":"/home/codespace/.vscode-remote/extensionsCache","install-builtin-extension":["GitHub.vscode-pull-request-github","github.github-vscode-theme","github.codespaces"],"update-extensions":false,"list-extensions":false,"show-versions":false,"force":false,"do-not-sync":true,"do-not-include-pack-dependencies":false,"pre-release":false,"start-server":true,"enable-remote-auto-shutdown":true,"remote-auto-shutdown-without-delay":false,"use-host-proxy":false,"without-browser-env-var":false,"help":false,"version":false,"user-data-dir":"/home/codespace/.vscode-remote/data","builtin-extensions-dir":"/vscode/bin/linux-x64/fcf604774b9f2674b473065736ee75077e256353/extensions","extensions-dir":"/home/codespace/.vscode-remote/extensions","logsPath":"/home/codespace/.vscode-remote/data/logs/20260624T043851"}
+2026-06-24 04:38:51.593 [info] 
+
+
+
+
+2026-06-24 04:38:51.593 [trace] [File Watcher (node.js)] Request to start watching: /home/codespace/.vscode-remote/data/Machine (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>),/home/codespace/.vscode-remote/data/Machine/settings.json (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>)
+2026-06-24 04:38:51.594 [trace] [File Watcher (node.js)] Started watching: '/home/codespace/.vscode-remote/data/Machine'
+2026-06-24 04:38:51.596 [trace] [File Watcher (node.js)] Started watching: '/home/codespace/.vscode-remote/data/Machine/settings.json'
+2026-06-24 04:38:51.626 [debug] ServerLifetime: scheduling shutdown timer
+2026-06-24 04:38:51.627 [info] [AgentHostChannel] Registered unavailable IPC channel 'agentHostProxy': no --agent-host-bridge-port / --agent-host-bridge-path set.
+2026-06-24 04:38:51.629 [trace] Installing builtin extensions passed via args...
+2026-06-24 04:38:51.631 [trace] Started scanning system extensions
+2026-06-24 04:38:51.632 [trace] Started scanning user extensions {"$mid":1,"external":"file:///home/codespace/.vscode-remote/extensions/extensions.json","path":"/home/codespace/.vscode-remote/extensions/extensions.json","scheme":"file"}
+2026-06-24 04:38:51.639 [info] Extension host agent started.
+2026-06-24 04:38:51.699 [trace] [File Watcher (node.js)] Request to start watching: /home/codespace/.vscode-remote/extensions (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>)
+2026-06-24 04:38:51.701 [info] Started initializing default profile extensions in extensions installation folder. file:///home/codespace/.vscode-remote/extensions
+2026-06-24 04:38:51.735 [trace] Deleting from cache /home/codespace/.vscode-remote/extensionsCache/ms-azuretools.vscode-docker-2.0.0
+2026-06-24 04:38:51.735 [trace] Deleting from cache /home/codespace/.vscode-remote/extensionsCache/dbaeumer.vscode-eslint-3.0.31
+2026-06-24 04:38:51.735 [trace] Deleting from cache /home/codespace/.vscode-remote/extensionsCache/vscjava.vscode-java-dependency-0.27.2026062300
+2026-06-24 04:38:51.736 [trace] Deleting from cache /home/codespace/.vscode-remote/extensionsCache/ms-toolsai.jupyter-2026.6.2026061001
+2026-06-24 04:38:51.736 [trace] [File Watcher (node.js)] Started watching: '/home/codespace/.vscode-remote/extensions'
+2026-06-24 04:38:51.780 [debug] ComputeTargetPlatform: linux-x64
+2026-06-24 04:38:51.860 [trace] [File Watcher (node.js)] [raw] ["rename"] extensions.json
+2026-06-24 04:38:51.862 [trace] [File Watcher (node.js)] [raw] ["change"] extensions.json
+2026-06-24 04:38:51.863 [trace] [File Watcher (node.js)] [ADDED] /home/codespace/.vscode-remote/extensions/extensions.json
+2026-06-24 04:38:51.925 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/codespace/.vscode-remote/extensions
+2026-06-24 04:38:51.929 [trace] [File Watcher (node.js)] Request to start watching: /home/codespace/.vscode-remote/extensions/extensions.json (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>)
+2026-06-24 04:38:51.930 [trace] Scanned user extensions: 0
+2026-06-24 04:38:51.931 [trace] Scanned system extensions: 35
+2026-06-24 04:38:51.944 [trace] [File Watcher (node.js)]  >> normalized [ADDED] /home/codespace/.vscode-remote/extensions/extensions.json
+2026-06-24 04:38:51.974 [trace] [File Watcher (node.js)] Started watching: '/home/codespace/.vscode-remote/extensions/extensions.json'
+2026-06-24 04:38:51.974 [trace] [File Watcher (node.js)] [CHANGED] /home/codespace/.vscode-remote/extensions/extensions.json
+2026-06-24 04:38:51.976 [debug] ComputeTargetPlatform: linux-x64
+2026-06-24 04:38:52.050 [trace] [File Watcher (node.js)]  >> normalized [CHANGED] /home/codespace/.vscode-remote/extensions/extensions.json
+2026-06-24 04:38:52.123 [trace] [127.0.0.1][d1f8d818][ExtensionHostConnection] - startParams language: zh-tw
+2026-06-24 04:38:52.123 [trace] [127.0.0.1][d1f8d818][ExtensionHostConnection] - startParams env: {}
+2026-06-24 04:38:52.126 [info] [127.0.0.1][d1f8d818][ExtensionHostConnection] New connection established.
+2026-06-24 04:38:52.126 [debug] ServerLifetime: consumer 'ExtensionHost:d1f8d818' active (total: 1)
+2026-06-24 04:38:52.126 [debug] ServerLifetime: cancelling shutdown timer
+2026-06-24 04:38:52.127 [info] [127.0.0.1][d1f8d818][ExtensionHostConnection] Starting extension host process...
+2026-06-24 04:38:52.129 [trace] resolveShellEnv(): skipped (--force-disable-user-env)
+2026-06-24 04:38:52.132 [trace] [reconnection-grace-time] Setting VSCODE_RECONNECTION_GRACE_TIME env var for extension host: 10800000ms (10800s)
+2026-06-24 04:38:52.148 [info] [127.0.0.1][d1f8d818][ExtensionHostConnection] <2298> Launched Extension Host Process.
+2026-06-24 04:38:52.251 [info] [127.0.0.1][e22342bc][ManagementConnection] New connection established.
+2026-06-24 04:38:52.391 [trace] [File Watcher (node.js)] [raw] ["rename"] .postCreateCommandMarker
+2026-06-24 04:38:52.394 [trace] [File Watcher (node.js)] [raw] ["change"] .postCreateCommandMarker
+2026-06-24 04:38:52.394 [trace] [File Watcher (node.js)] [ADDED] /home/codespace/.vscode-remote/data/Machine/.postCreateCommandMarker
+2026-06-24 04:38:52.470 [trace] [File Watcher (node.js)]  >> normalized [ADDED] /home/codespace/.vscode-remote/data/Machine/.postCreateCommandMarker
+2026-06-24 04:38:52.496 [trace] [File Watcher (node.js)] [CHANGED] /home/codespace/.vscode-remote/data/Machine/.postCreateCommandMarker
+2026-06-24 04:38:52.560 [trace] [reconnection-grace-time] Server sending grace time to client: 10800000ms (10800s)
+2026-06-24 04:38:52.563 [trace] ExtensionManagementService.updateControlCache
+2026-06-24 04:38:52.564 [trace] Started scanning system extensions
+2026-06-24 04:38:52.565 [trace] Started scanning user extensions {"$mid":1,"fsPath":"/home/codespace/.vscode-remote/extensions/extensions.json","external":"file:///home/codespace/.vscode-remote/extensions/extensions.json","path":"/home/codespace/.vscode-remote/extensions/extensions.json","scheme":"file"}
+2026-06-24 04:38:52.566 [trace] Started scanning user extensions {"$mid":1,"fsPath":"/home/codespace/.vscode-remote/extensions/extensions.json","external":"file:///home/codespace/.vscode-remote/extensions/extensions.json","path":"/home/codespace/.vscode-remote/extensions/extensions.json","scheme":"file"}
+2026-06-24 04:38:52.568 [trace] [Marketplace] Setting manifest available
+2026-06-24 04:38:52.575 [trace] resolveShellEnv(): skipped (--force-disable-user-env)
+2026-06-24 04:38:52.578 [trace] resolveShellEnv(): skipped (--force-disable-user-env)
+2026-06-24 04:38:52.578 [trace] resolveShellEnv(): skipped (--force-disable-user-env)
+2026-06-24 04:38:52.578 [trace] resolveShellEnv(): skipped (--force-disable-user-env)
+2026-06-24 04:38:52.587 [trace] #1: https://main.vscode-cdn.net/extensions/marketplace.json - begin GET {}
+2026-06-24 04:38:52.596 [trace] #2: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/vscode-pull-request-github/latest - begin GET {"X-Market-Client-Id":"VSCode 1.125.1","User-Agent":"VSCode 1.125.1 (Code)","X-Market-User-Id":"097caea8-621e-4762-aaec-5091db13f69a","VSCode-SessionId":"181b7ebfb3d09c031763d4bea56326f9e24791e681d96cf97fffd0cd65ddc165","Content-Type":"application/json","Accept":"application/json;api-version=7.2-preview","Accept-Encoding":"gzip"}
+2026-06-24 04:38:52.605 [trace] #3: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/github-vscode-theme/latest - begin GET {"X-Market-Client-Id":"VSCode 1.125.1","User-Agent":"VSCode 1.125.1 (Code)","X-Market-User-Id":"097caea8-621e-4762-aaec-5091db13f69a","VSCode-SessionId":"181b7ebfb3d09c031763d4bea56326f9e24791e681d96cf97fffd0cd65ddc165","Content-Type":"application/json","Accept":"application/json;api-version=7.2-preview","Accept-Encoding":"gzip"}
+2026-06-24 04:38:52.606 [trace] #4: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/codespaces/latest - begin GET {"X-Market-Client-Id":"VSCode 1.125.1","User-Agent":"VSCode 1.125.1 (Code)","X-Market-User-Id":"097caea8-621e-4762-aaec-5091db13f69a","VSCode-SessionId":"181b7ebfb3d09c031763d4bea56326f9e24791e681d96cf97fffd0cd65ddc165","Content-Type":"application/json","Accept":"application/json;api-version=7.2-preview","Accept-Encoding":"gzip"}
+2026-06-24 04:38:52.645 [trace] [File Watcher (node.js)]  >> normalized [CHANGED] /home/codespace/.vscode-remote/data/Machine/.postCreateCommandMarker
+2026-06-24 04:38:52.655 [trace] AbstractMcpResourceManagementService#populateLocalServers file:///home/codespace/.vscode-remote/data/User/mcp.json
+2026-06-24 04:38:52.714 [trace] [File Watcher (node.js)] Request to start watching: /home/codespace/.vscode-remote/data/User/mcp.json (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>)
+2026-06-24 04:38:52.716 [trace] [File Watcher (node.js)] ignoring a path for watching who's stat info failed to resolve: /home/codespace/.vscode-remote/data/User/mcp.json (error: Error: ENOENT: no such file or directory, stat '/home/codespace/.vscode-remote/data/User/mcp.json')
+2026-06-24 04:38:52.716 [trace] [File Watcher (node.js)] starting fs.watchFile() on /home/codespace/.vscode-remote/data/User/mcp.json (correlationId: undefined)
+2026-06-24 04:38:52.791 [trace] #1: https://main.vscode-cdn.net/extensions/marketplace.json - end GET 200 {"date":"Wed, 24 Jun 2026 04:38:52 GMT","content-type":"application/json","content-length":"71596","connection":"keep-alive","cache-control":"max-age=3600","last-modified":"Tue, 16 Jun 2026 22:16:34 GMT","etag":"\"0x8DECBF4ED2B4147\"","x-ms-request-id":"cf1675f9-801e-00a1-06dd-fdab7b000000","x-ms-version":"2018-03-28","x-azure-ref":"20260624T043852Z-16596cc5b6dpcd75hC1SG190ew000000012000000000af3r","x-fd-int-roxy-purgeid":"3","x-cache":"TCP_HIT","vary":"Origin","cross-origin-resource-policy":"cross-origin","accept-ranges":"bytes"}
+2026-06-24 04:38:52.818 [trace] #3: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/github-vscode-theme/latest - end GET 200 {"cache-control":"public, max-age=1200, stale-while-revalidate=300, stale-if-error=600","transfer-encoding":"chunked","content-type":"application/json; charset=utf-8; api-version=7.2-preview.1","content-encoding":"gzip","x-cache":"TCP_HIT","p3p":"CP=\"CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT\"","x-tfs-processid":"c29394e9-e866-4397-9298-ef0b66807af3","strict-transport-security":"max-age=31536000; includeSubDomains","activityid":"7a2d299d-d0fe-416d-a293-3913f3bfffaf","x-tfs-session":"7a2d299d-d0fe-416d-a293-3913f3bfffaf","x-vss-e2eid":"7a2d299d-d0fe-416d-a293-3913f3bfffaf","x-vss-senderdeploymentid":"2663b13f-50e3-a655-a159-22f6f4725fab","request-context":"appId=cid-v1:84715e31-583a-4723-a46d-946169b2f4a8","access-control-expose-headers":"Request-Context","x-content-type-options":"nosniff","x-cid":"7","x-ccc":"SG","x-msedge-ref":"Ref A: 9D27BEA698884665A8D62A9E565A25C0 Ref B: SG2AA1070304036 Ref C: 2026-06-24T04:38:52Z","date":"Wed, 24 Jun 2026 04:38:52 GMT"}
+2026-06-24 04:38:52.819 [trace] #2: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/vscode-pull-request-github/latest - end GET 200 {"cache-control":"public, max-age=1200, stale-while-revalidate=300, stale-if-error=600","transfer-encoding":"chunked","content-type":"application/json; charset=utf-8; api-version=7.2-preview.1","content-encoding":"gzip","x-cache":"TCP_HIT","p3p":"CP=\"CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT\"","x-tfs-processid":"72ffd139-bd35-44ef-b45b-40a46fd85b66","strict-transport-security":"max-age=31536000; includeSubDomains","activityid":"1f9e617d-d46b-4ce3-ac9a-b353e84f74cb","x-tfs-session":"1f9e617d-d46b-4ce3-ac9a-b353e84f74cb","x-vss-e2eid":"1f9e617d-d46b-4ce3-ac9a-b353e84f74cb","x-vss-senderdeploymentid":"2663b13f-50e3-a655-a159-22f6f4725fab","request-context":"appId=cid-v1:84715e31-583a-4723-a46d-946169b2f4a8","access-control-expose-headers":"Request-Context","x-content-type-options":"nosniff","x-cid":"7","x-ccc":"SG","x-msedge-ref":"Ref A: B33A0B030CAF4935B39161CEB8F9D081 Ref B: SG2AA1070302052 Ref C: 2026-06-24T04:38:52Z","date":"Wed, 24 Jun 2026 04:38:52 GMT"}
+2026-06-24 04:38:52.821 [info] Log level changed to info
+2026-06-24 04:38:53.221 [info] [127.0.0.1][d1f8d818][ExtensionHostConnection] <2298> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-06-24 04:38:53.342 [info] Installing builtin extension 'github.github-vscode-theme'...
+2026-06-24 04:38:53.347 [info] Installing builtin extension 'github.vscode-pull-request-github'...
+2026-06-24 04:38:53.378 [info] Installing builtin extension 'github.codespaces'...
+2026-06-24 04:38:53.385 [info] Getting Manifest... github.github-vscode-theme
+2026-06-24 04:38:53.385 [info] Getting Manifest... github.vscode-pull-request-github
+2026-06-24 04:38:53.387 [info] Getting Manifest... github.codespaces
+2026-06-24 04:38:53.759 [info] Installing extension: github.github-vscode-theme {"isMachineScoped":true,"installPreReleaseVersion":false,"isBuiltin":true,"installGivenVersion":false,"isApplicationScoped":true,"profileLocation":{"$mid":1,"fsPath":"/home/codespace/.vscode-remote/extensions/extensions.json","external":"file:///home/codespace/.vscode-remote/extensions/extensions.json","path":"/home/codespace/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.125.1","date":"2026-06-19T08:39:34Z"}}
+2026-06-24 04:38:53.761 [info] Installing extension: github.codespaces {"isMachineScoped":true,"installPreReleaseVersion":false,"isBuiltin":true,"installGivenVersion":false,"isApplicationScoped":true,"profileLocation":{"$mid":1,"fsPath":"/home/codespace/.vscode-remote/extensions/extensions.json","external":"file:///home/codespace/.vscode-remote/extensions/extensions.json","path":"/home/codespace/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.125.1","date":"2026-06-19T08:39:34Z"}}
+2026-06-24 04:38:53.762 [info] Installing extension: github.vscode-pull-request-github {"isMachineScoped":true,"installPreReleaseVersion":false,"isBuiltin":true,"installGivenVersion":false,"isApplicationScoped":true,"profileLocation":{"$mid":1,"fsPath":"/home/codespace/.vscode-remote/extensions/extensions.json","external":"file:///home/codespace/.vscode-remote/extensions/extensions.json","path":"/home/codespace/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.125.1","date":"2026-06-19T08:39:34Z"}}
+2026-06-24 04:39:02.382 [info] Extension signature verification result for github.github-vscode-theme: Success. Internal Code: 0. Executed: true. Duration: 6223ms.
+2026-06-24 04:39:02.474 [info] Extension signature verification result for github.codespaces: Success. Internal Code: 0. Executed: true. Duration: 6348ms.
+2026-06-24 04:39:02.510 [info] Extension signature verification result for github.vscode-pull-request-github: Success. Internal Code: 0. Executed: true. Duration: 6023ms.
+2026-06-24 04:39:02.635 [info] Extracted extension to file:///home/codespace/.vscode-remote/extensions/github.github-vscode-theme-6.3.5: github.github-vscode-theme
+2026-06-24 04:39:02.680 [info] Renamed to /home/codespace/.vscode-remote/extensions/github.github-vscode-theme-6.3.5
+2026-06-24 04:39:03.413 [info] Extracted extension to file:///home/codespace/.vscode-remote/extensions/github.vscode-pull-request-github-0.150.0: github.vscode-pull-request-github
+2026-06-24 04:39:03.462 [info] Renamed to /home/codespace/.vscode-remote/extensions/github.vscode-pull-request-github-0.150.0
+2026-06-24 04:39:03.632 [info] Extracted extension to file:///home/codespace/.vscode-remote/extensions/github.codespaces-1.18.13: github.codespaces
+2026-06-24 04:39:03.659 [info] Renamed to /home/codespace/.vscode-remote/extensions/github.codespaces-1.18.13
+2026-06-24 04:39:03.784 [info] Extension installed successfully: github.github-vscode-theme file:///home/codespace/.vscode-remote/extensions/extensions.json
+2026-06-24 04:39:03.784 [info] Extension installed successfully: github.vscode-pull-request-github file:///home/codespace/.vscode-remote/extensions/extensions.json
+2026-06-24 04:39:03.785 [info] Extension installed successfully: github.codespaces file:///home/codespace/.vscode-remote/extensions/extensions.json
+2026-06-24 04:39:03.794 [info] Extension 'github.github-vscode-theme' v6.3.5 was successfully installed.
+2026-06-24 04:39:03.795 [info] Extension 'github.vscode-pull-request-github' v0.150.0 was successfully installed.
+2026-06-24 04:39:03.795 [info] Extension 'github.codespaces' v1.18.13 was successfully installed.
+2026-06-24 04:39:03.828 [info] Installing extensions...
+2026-06-24 04:39:03.976 [info] Installing extension 'ms-ceintl.vscode-language-pack-zh-hant'...
+2026-06-24 04:39:04.470 [info] Getting Manifest... ms-ceintl.vscode-language-pack-zh-hant
+2026-06-24 04:39:04.734 [info] Installing extension: ms-ceintl.vscode-language-pack-zh-hant {"isMachineScoped":true,"isBuiltin":false,"installGivenVersion":false,"isApplicationScoped":true,"profileLocation":{"$mid":1,"fsPath":"/home/codespace/.vscode-remote/extensions/extensions.json","external":"file:///home/codespace/.vscode-remote/extensions/extensions.json","path":"/home/codespace/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.125.1","date":"2026-06-19T08:39:34Z"}}
+2026-06-24 04:39:06.269 [info] Extension signature verification result for ms-ceintl.vscode-language-pack-zh-hant: Success. Internal Code: 0. Executed: true. Duration: 1141ms.
+2026-06-24 04:39:06.419 [info] Extracted extension to file:///home/codespace/.vscode-remote/extensions/ms-ceintl.vscode-language-pack-zh-hant-1.125.2026062000: ms-ceintl.vscode-language-pack-zh-hant
+2026-06-24 04:39:06.439 [info] Renamed to /home/codespace/.vscode-remote/extensions/ms-ceintl.vscode-language-pack-zh-hant-1.125.2026062000
+2026-06-24 04:39:06.459 [info] Adding language packs from the extension ms-ceintl.vscode-language-pack-zh-hant
+2026-06-24 04:39:06.477 [info] Extension installed successfully: ms-ceintl.vscode-language-pack-zh-hant file:///home/codespace/.vscode-remote/extensions/extensions.json
+2026-06-24 04:39:06.478 [info] Extension 'ms-ceintl.vscode-language-pack-zh-hant' v1.125.2026062000 was successfully installed.
+2026-06-24 04:39:31.769 [info] Getting Manifest... vscjava.vscode-java-pack
+2026-06-24 04:39:32.337 [info] Installing extension: vscjava.vscode-java-pack {"isMachineScoped":false,"isBuiltin":false,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/codespace/.vscode-remote/extensions/extensions.json","external":"file:///home/codespace/.vscode-remote/extensions/extensions.json","path":"/home/codespace/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.125.1","date":"2026-06-19T08:39:34Z"}}
+2026-06-24 04:39:32.773 [info] Getting Manifest... vscjava.vscode-java-debug
+2026-06-24 04:39:32.780 [info] Getting Manifest... vscjava.vscode-java-test
+2026-06-24 04:39:33.421 [info] Getting Manifest... redhat.java
+2026-06-24 04:39:34.704 [info] Getting Manifest... vscjava.vscode-maven
+2026-06-24 04:39:34.773 [info] Getting Manifest... vscjava.vscode-gradle
+2026-06-24 04:39:34.778 [info] Getting Manifest... vscjava.vscode-java-dependency
+2026-06-24 04:39:34.784 [info] Installing extension: vscjava.vscode-java-debug {"isMachineScoped":false,"isBuiltin":false,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/codespace/.vscode-remote/extensions/extensions.json","external":"file:///home/codespace/.vscode-remote/extensions/extensions.json","path":"/home/codespace/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.125.1","date":"2026-06-19T08:39:34Z"},"pinned":false,"installGivenVersion":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2026-06-24 04:39:34.785 [info] Installing extension: vscjava.vscode-java-test {"isMachineScoped":false,"isBuiltin":false,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/codespace/.vscode-remote/extensions/extensions.json","external":"file:///home/codespace/.vscode-remote/extensions/extensions.json","path":"/home/codespace/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.125.1","date":"2026-06-19T08:39:34Z"},"pinned":false,"installGivenVersion":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2026-06-24 04:39:34.786 [info] Installing extension: redhat.java {"isMachineScoped":false,"isBuiltin":false,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/codespace/.vscode-remote/extensions/extensions.json","external":"file:///home/codespace/.vscode-remote/extensions/extensions.json","path":"/home/codespace/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.125.1","date":"2026-06-19T08:39:34Z"},"pinned":false,"installGivenVersion":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2026-06-24 04:39:34.787 [info] Installing extension: vscjava.vscode-maven {"isMachineScoped":false,"isBuiltin":false,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/codespace/.vscode-remote/extensions/extensions.json","external":"file:///home/codespace/.vscode-remote/extensions/extensions.json","path":"/home/codespace/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.125.1","date":"2026-06-19T08:39:34Z"},"pinned":false,"installGivenVersion":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2026-06-24 04:39:34.788 [info] Installing extension: vscjava.vscode-gradle {"isMachineScoped":false,"isBuiltin":false,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/codespace/.vscode-remote/extensions/extensions.json","external":"file:///home/codespace/.vscode-remote/extensions/extensions.json","path":"/home/codespace/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.125.1","date":"2026-06-19T08:39:34Z"},"pinned":false,"installGivenVersion":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2026-06-24 04:39:34.789 [info] Installing extension: vscjava.vscode-java-dependency {"isMachineScoped":false,"isBuiltin":false,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/codespace/.vscode-remote/extensions/extensions.json","external":"file:///home/codespace/.vscode-remote/extensions/extensions.json","path":"/home/codespace/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.125.1","date":"2026-06-19T08:39:34Z"},"pinned":false,"installGivenVersion":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2026-06-24 04:39:45.164 [info] Extension signature verification result for vscjava.vscode-java-pack: Success. Internal Code: 0. Executed: true. Duration: 8613ms.
+2026-06-24 04:39:45.501 [info] Extension signature verification result for vscjava.vscode-java-debug: Success. Internal Code: 0. Executed: true. Duration: 8985ms.
+2026-06-24 04:39:45.582 [info] Extension signature verification result for vscjava.vscode-java-test: Success. Internal Code: 0. Executed: true. Duration: 8979ms.
+2026-06-24 04:39:46.080 [info] Extension signature verification result for vscjava.vscode-gradle: Success. Internal Code: 0. Executed: true. Duration: 9284ms.
+2026-06-24 04:39:46.285 [info] Extension signature verification result for vscjava.vscode-java-dependency: Success. Internal Code: 0. Executed: true. Duration: 9441ms.
+2026-06-24 04:39:46.305 [info] Extension signature verification result for vscjava.vscode-maven: Success. Internal Code: 0. Executed: true. Duration: 9413ms.
+2026-06-24 04:39:46.405 [info] Extracted extension to file:///home/codespace/.vscode-remote/extensions/vscjava.vscode-java-debug-0.59.0: vscjava.vscode-java-debug
+2026-06-24 04:39:46.464 [info] Renamed to /home/codespace/.vscode-remote/extensions/vscjava.vscode-java-debug-0.59.0
+2026-06-24 04:39:46.562 [info] Extracted extension to file:///home/codespace/.vscode-remote/extensions/vscjava.vscode-java-pack-0.31.1: vscjava.vscode-java-pack
+2026-06-24 04:39:46.585 [info] Renamed to /home/codespace/.vscode-remote/extensions/vscjava.vscode-java-pack-0.31.1
+2026-06-24 04:39:46.713 [info] Extracted extension to file:///home/codespace/.vscode-remote/extensions/vscjava.vscode-java-dependency-0.27.5: vscjava.vscode-java-dependency
+2026-06-24 04:39:46.740 [info] Renamed to /home/codespace/.vscode-remote/extensions/vscjava.vscode-java-dependency-0.27.5
+2026-06-24 04:39:46.747 [info] Extracted extension to file:///home/codespace/.vscode-remote/extensions/vscjava.vscode-java-test-0.45.0: vscjava.vscode-java-test
+2026-06-24 04:39:46.762 [info] Renamed to /home/codespace/.vscode-remote/extensions/vscjava.vscode-java-test-0.45.0
+2026-06-24 04:39:47.513 [info] Extension signature verification result for redhat.java: Success. Internal Code: 0. Executed: true. Duration: 6105ms.
+2026-06-24 04:39:47.548 [info] Extracted extension to file:///home/codespace/.vscode-remote/extensions/vscjava.vscode-maven-0.45.3: vscjava.vscode-maven
+2026-06-24 04:39:48.310 [info] Renamed to /home/codespace/.vscode-remote/extensions/vscjava.vscode-maven-0.45.3
+2026-06-24 04:39:48.429 [info] Extracted extension to file:///home/codespace/.vscode-remote/extensions/vscjava.vscode-gradle-3.17.3: vscjava.vscode-gradle
+2026-06-24 04:39:48.441 [info] Renamed to /home/codespace/.vscode-remote/extensions/vscjava.vscode-gradle-3.17.3
+2026-06-24 04:39:50.724 [info] Extracted extension to file:///home/codespace/.vscode-remote/extensions/redhat.java-1.54.0-linux-x64: redhat.java
+2026-06-24 04:39:50.800 [info] Renamed to /home/codespace/.vscode-remote/extensions/redhat.java-1.54.0-linux-x64
+2026-06-24 04:39:50.825 [info] Extension installed successfully: vscjava.vscode-java-debug file:///home/codespace/.vscode-remote/extensions/extensions.json
+2026-06-24 04:39:50.825 [info] Extension installed successfully: vscjava.vscode-java-pack file:///home/codespace/.vscode-remote/extensions/extensions.json
+2026-06-24 04:39:50.825 [info] Extension installed successfully: vscjava.vscode-java-dependency file:///home/codespace/.vscode-remote/extensions/extensions.json
+2026-06-24 04:39:50.825 [info] Extension installed successfully: vscjava.vscode-java-test file:///home/codespace/.vscode-remote/extensions/extensions.json
+2026-06-24 04:39:50.825 [info] Extension installed successfully: vscjava.vscode-maven file:///home/codespace/.vscode-remote/extensions/extensions.json
+2026-06-24 04:39:50.825 [info] Extension installed successfully: vscjava.vscode-gradle file:///home/codespace/.vscode-remote/extensions/extensions.json
+2026-06-24 04:39:50.825 [info] Extension installed successfully: redhat.java file:///home/codespace/.vscode-remote/extensions/extensions.json
+2026-06-24 04:40:29.851 [info] Getting Manifest... eamodio.gitlens
+2026-06-24 04:40:30.119 [info] Installing extension: eamodio.gitlens {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"isBuiltin":false,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/home/codespace/.vscode-remote/extensions/extensions.json","external":"file:///home/codespace/.vscode-remote/extensions/extensions.json","path":"/home/codespace/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.125.1","date":"2026-06-19T08:39:34Z"}}
+2026-06-24 04:40:32.741 [info] Extension signature verification result for eamodio.gitlens: Success. Internal Code: 0. Executed: true. Duration: 1854ms.
+2026-06-24 04:40:34.524 [info] Extracted extension to file:///home/codespace/.vscode-remote/extensions/eamodio.gitlens-18.2.0: eamodio.gitlens
+2026-06-24 04:40:35.540 [info] Renamed to /home/codespace/.vscode-remote/extensions/eamodio.gitlens-18.2.0
+2026-06-24 04:40:35.753 [info] Extension installed successfully: eamodio.gitlens file:///home/codespace/.vscode-remote/extensions/extensions.json

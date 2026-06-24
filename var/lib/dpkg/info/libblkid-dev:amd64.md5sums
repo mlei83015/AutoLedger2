@@ -1,0 +1,5 @@
+06b5a540a837190cc66c305a685632b7  usr/include/blkid/blkid.h
+d29320dd5138b6aef233a870e1cc5c34  usr/lib/x86_64-linux-gnu/libblkid.a
+92249e044771a9f5bf4e5f1e83f27260  usr/lib/x86_64-linux-gnu/pkgconfig/blkid.pc
+4e3ed275af9c214606341bc158e7acf4  usr/share/doc/libblkid-dev/copyright
+c5d28303e0c51a41641ca877af8f53f9  usr/share/man/man3/libblkid.3.gz

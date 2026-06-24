@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<libraryInfos>
+    <libraryInfo home="/usr/local/sdkman/candidates/java/21.0.10-ms" version="21.0.10"/>
+    <libraryInfo home="/home/codespace/.vscode-remote/extensions/redhat.java-1.54.0-linux-x64/jre/21.0.10-linux-x86_64" version="21.0.10"/>
+    <libraryInfo home="/usr/local/sdkman/candidates/java/25.0.2-ms" version="25.0.2"/>
+</libraryInfos>

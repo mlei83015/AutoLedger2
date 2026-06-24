@@ -1,0 +1,106 @@
+2026-06-24 04:39:14.675 [info] [主要] 記錄層級：Info
+2026-06-24 04:39:14.675 [info] [主要] 正在驗證在下列位置找到的 Git："git"
+2026-06-24 04:39:14.675 [info] [主要] 正在使用來自 "git" 的 Git "2.53.0"
+2026-06-24 04:39:14.675 [info] [Model][doInitialScan] Initial repository scan started
+2026-06-24 04:39:14.675 [info] > git rev-parse --show-toplevel [18ms]
+2026-06-24 04:39:14.675 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [71ms]
+2026-06-24 04:39:15.159 [info] [Model][openRepository] Opened repository (path): /workspaces/AutoLedger2
+2026-06-24 04:39:15.159 [info] [Model][openRepository] Opened repository (real path): /workspaces/AutoLedger2
+2026-06-24 04:39:15.159 [info] [Model][openRepository] Opened repository (kind): repository
+2026-06-24 04:39:15.670 [info] > git config --get --local core.virtualfilesystem [495ms]
+2026-06-24 04:39:15.671 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-24 04:39:15.868 [info] > git rev-parse --show-toplevel [204ms]
+2026-06-24 04:39:15.872 [info] > git config --get commit.template [225ms]
+2026-06-24 04:39:15.991 [info] > git rev-parse --show-toplevel [59ms]
+2026-06-24 04:39:16.000 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-06-24 04:39:16.037 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [75ms]
+2026-06-24 04:39:16.057 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/AutoLedger2/.git/refs/remotes/origin/main'
+2026-06-24 04:39:16.084 [info] > git rev-parse refs/remotes/origin/main [28ms]
+2026-06-24 04:39:16.141 [info] > git status -z -uall [36ms]
+2026-06-24 04:39:16.152 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [18ms]
+2026-06-24 04:39:16.364 [info] > git check-ignore -v -z --stdin [54ms]
+2026-06-24 04:39:16.366 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [94ms]
+2026-06-24 04:39:16.384 [info] > git config --get commit.template [40ms]
+2026-06-24 04:39:16.400 [info] > git config --get --local branch.main.vscode-merge-base [21ms]
+2026-06-24 04:39:16.401 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-24 04:39:16.433 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [35ms]
+2026-06-24 04:39:16.444 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/AutoLedger2/.git/refs/remotes/origin/main'
+2026-06-24 04:39:16.444 [info] > git reflog main --grep-reflog=branch: Created from *. [28ms]
+2026-06-24 04:39:16.465 [info] > git rev-parse refs/remotes/origin/main [21ms]
+2026-06-24 04:39:16.499 [info] > git status -z -uall [24ms]
+2026-06-24 04:39:16.500 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [42ms]
+2026-06-24 04:39:16.517 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [19ms]
+2026-06-24 04:39:16.672 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [163ms]
+2026-06-24 04:39:16.906 [info] > git config --add --local branch.main.vscode-merge-base origin/main [225ms]
+2026-06-24 04:39:17.055 [info] > git config --get commit.template [17ms]
+2026-06-24 04:39:17.378 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [186ms]
+2026-06-24 04:39:17.388 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/AutoLedger2/.git/refs/remotes/origin/main'
+2026-06-24 04:39:17.410 [info] > git config --local -l [34ms]
+2026-06-24 04:39:17.417 [info] > git rev-parse refs/remotes/origin/main [29ms]
+2026-06-24 04:39:17.461 [info] > git status -z -uall [23ms]
+2026-06-24 04:39:17.651 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [199ms]
+2026-06-24 04:39:17.708 [info] > git merge-base refs/heads/main refs/remotes/origin/main [32ms]
+2026-06-24 04:39:17.721 [info] > git config --local -l [92ms]
+2026-06-24 04:39:17.726 [info] > git config --local -l [106ms]
+2026-06-24 04:39:17.727 [info] > git config --local -l [124ms]
+2026-06-24 04:39:17.729 [info] > git config --local -l [145ms]
+2026-06-24 04:39:17.738 [info] > git diff --raw --numstat --diff-filter=ADMR -z --find-renames=50% a14081f8655df8a68079fbc7504ed40f17e85fd9...refs/remotes/origin/main -- [16ms]
+2026-06-24 04:39:17.738 [info] > git merge-base refs/heads/main refs/remotes/origin/main [44ms]
+2026-06-24 04:39:17.900 [info] > git diff --raw --numstat --diff-filter=ADMR -z --find-renames=50% a14081f8655df8a68079fbc7504ed40f17e85fd9...refs/remotes/origin/main -- [151ms]
+2026-06-24 04:39:18.724 [info] > git config --local -l [165ms]
+2026-06-24 04:39:18.744 [info] > git for-each-ref --count=10 --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) refs/heads/ [208ms]
+2026-06-24 04:39:18.764 [info] > git config --local -l [237ms]
+2026-06-24 04:39:18.769 [info] > git config --local -l [257ms]
+2026-06-24 04:39:18.772 [info] > git config --local -l [270ms]
+2026-06-24 04:39:18.774 [info] > git config --local -l [291ms]
+2026-06-24 04:39:18.774 [info] > git config --local -l [307ms]
+2026-06-24 04:39:19.025 [info] > git config --local -l [261ms]
+2026-06-24 04:39:19.515 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [476ms]
+2026-06-24 04:39:42.839 [info] > git config --get commit.template [65ms]
+2026-06-24 04:39:43.128 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [132ms]
+2026-06-24 04:39:43.240 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/AutoLedger2/.git/refs/remotes/origin/main'
+2026-06-24 04:39:43.253 [info] > git rev-parse refs/remotes/origin/main [14ms]
+2026-06-24 04:39:43.526 [info] > git status -z -uall [195ms]
+2026-06-24 04:39:43.527 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [119ms]
+2026-06-24 04:40:17.316 [info] > git config --get commit.template [16ms]
+2026-06-24 04:40:17.351 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2026-06-24 04:40:17.380 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/AutoLedger2/.git/refs/remotes/origin/main'
+2026-06-24 04:40:17.402 [info] > git rev-parse refs/remotes/origin/main [22ms]
+2026-06-24 04:40:17.509 [info] > git status -z -uall [62ms]
+2026-06-24 04:40:17.516 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [17ms]
+2026-06-24 04:40:45.644 [info] > git config --get commit.template [88ms]
+2026-06-24 04:40:45.711 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2026-06-24 04:40:45.770 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/AutoLedger2/.git/refs/remotes/origin/main'
+2026-06-24 04:40:45.816 [info] > git rev-parse refs/remotes/origin/main [46ms]
+2026-06-24 04:40:45.887 [info] > git status -z -uall [46ms]
+2026-06-24 04:40:45.904 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [29ms]
+2026-06-24 04:40:46.762 [info] > git config --get commit.template [40ms]
+2026-06-24 04:40:46.877 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [16ms]
+2026-06-24 04:40:46.972 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/AutoLedger2/.git/refs/remotes/origin/main'
+2026-06-24 04:40:46.992 [info] > git rev-parse refs/remotes/origin/main [19ms]
+2026-06-24 04:40:47.167 [info] > git status -z -uall [94ms]
+2026-06-24 04:40:47.168 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [32ms]
+2026-06-24 04:40:47.720 [info] > git merge-base refs/heads/main refs/remotes/origin/main [285ms]
+2026-06-24 04:40:47.780 [info] > git config --local -l [404ms]
+2026-06-24 04:40:47.784 [info] > git config --local -l [490ms]
+2026-06-24 04:40:48.277 [info] > git diff --raw --numstat --diff-filter=ADMR -z --find-renames=50% a14081f8655df8a68079fbc7504ed40f17e85fd9...refs/remotes/origin/main -- [498ms]
+2026-06-24 04:40:48.286 [info] > git config --get commit.template [9ms]
+2026-06-24 04:40:49.320 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [993ms]
+2026-06-24 04:40:49.362 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/AutoLedger2/.git/refs/remotes/origin/main'
+2026-06-24 04:40:49.375 [info] > git config --local -l [89ms]
+2026-06-24 04:40:49.460 [info] > git rev-parse refs/remotes/origin/main [99ms]
+2026-06-24 04:40:49.695 [info] > git status -z -uall [195ms]
+2026-06-24 04:40:49.696 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [75ms]
+2026-06-24 04:40:49.722 [info] > git config --local -l [11ms]
+2026-06-24 04:41:54.920 [info] > git config --get commit.template [10ms]
+2026-06-24 04:41:54.922 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2026-06-24 04:41:54.932 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/AutoLedger2/.git/refs/remotes/origin/main'
+2026-06-24 04:41:54.934 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2026-06-24 04:41:54.957 [info] > git status -z -uall [14ms]
+2026-06-24 04:41:54.962 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2026-06-24 04:42:23.588 [info] > git config --get commit.template [52ms]
+2026-06-24 04:42:23.593 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [38ms]
+2026-06-24 04:42:23.614 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/workspaces/AutoLedger2/.git/refs/remotes/origin/main'
+2026-06-24 04:42:23.643 [info] > git rev-parse refs/remotes/origin/main [29ms]
+2026-06-24 04:42:23.707 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-06-24 04:42:24.232 [info] > git status -z -uall [551ms]

@@ -1,0 +1,15 @@
+/.
+/usr
+/usr/lib
+/usr/lib/bfd-plugins
+/usr/lib/llvm-18
+/usr/lib/llvm-18/lib
+/usr/lib/llvm-18/lib/LLVMPolly.so
+/usr/lib/llvm-18/lib/LLVMgold.so
+/usr/lib/llvm-18/lib/libLTO.so.18.1
+/usr/share
+/usr/share/doc
+/usr/share/doc/llvm-18-linker-tools
+/usr/share/doc/llvm-18-linker-tools/copyright
+/usr/lib/bfd-plugins/LLVMgold-18.so
+/usr/share/doc/llvm-18-linker-tools/changelog.Debian.gz

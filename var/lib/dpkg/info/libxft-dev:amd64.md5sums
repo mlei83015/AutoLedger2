@@ -1,0 +1,6 @@
+8ff10e42a300553b93f933166fdb89b0  usr/include/X11/Xft/Xft.h
+0acc042178c68b30be218b5a58377d36  usr/include/X11/Xft/XftCompat.h
+e4e378bfe657470c6f4739c0952101f7  usr/lib/x86_64-linux-gnu/libXft.a
+c37b350cd0b8719c3dcca8228c347837  usr/lib/x86_64-linux-gnu/pkgconfig/xft.pc
+46a31477b69ef550bd7d3fa0429854f3  usr/share/doc/libxft-dev/copyright
+04009eb23fcea8ba56fded37fd6206a8  usr/share/man/man3/Xft.3.gz

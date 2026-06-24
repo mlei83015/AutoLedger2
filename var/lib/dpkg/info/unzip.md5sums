@@ -1,0 +1,16 @@
+9bec223eb28a13d19fc9b1632c049208  usr/bin/funzip
+909be5ac8b0fc6ce536ee85e8d4930e9  usr/bin/unzip
+8359dc27d02ea2f23e876673cfe9c7ba  usr/bin/unzipsfx
+c02a470bb83e960652367abaadf07f16  usr/bin/zipgrep
+909be5ac8b0fc6ce536ee85e8d4930e9  usr/bin/zipinfo
+45f88de1b0ec44c6429145699e61dea9  usr/lib/mime/packages/unzip
+889719b85e5472d3edb4e1b82c949619  usr/share/doc/unzip/BUGS
+34abdab59a7c5b70edccb4ed28446643  usr/share/doc/unzip/History.600.gz
+a1ad64603167b75b8f2df432bb6cc695  usr/share/doc/unzip/ToDo
+b3cbbc57ad6047dee92dd60b84907ea9  usr/share/doc/unzip/changelog.Debian.gz
+c183e98749986889c8ff7444ec8f9c22  usr/share/doc/unzip/copyright
+bd536c5a2ea407a65121875906bde949  usr/share/man/man1/funzip.1.gz
+ef66a97aba1bc7bb0ceaee8d4aa020d2  usr/share/man/man1/unzip.1.gz
+0e738dae6c31d44a17d2cf6fd4e7e893  usr/share/man/man1/unzipsfx.1.gz
+405ba847296ec8553a21c3461e1e9ca1  usr/share/man/man1/zipgrep.1.gz
+299ec662539ffb176900a6a1410da13f  usr/share/man/man1/zipinfo.1.gz

@@ -1,0 +1,5 @@
+# Monitor the dynamic linker from the native multiarch package that is shared
+# with us.
+interest-noawait /usr/lib/ld-linux.so.2
+# Triggers added by dh_makeshlibs/13.14.1ubuntu5
+activate-noawait ldconfig

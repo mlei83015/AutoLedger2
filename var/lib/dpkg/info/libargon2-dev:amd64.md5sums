@@ -1,0 +1,4 @@
+06325a873b454bf69c95d49adf23cf98  usr/include/argon2.h
+d0ca832bb2121b7f326243d9e807f04c  usr/lib/x86_64-linux-gnu/libargon2.a
+c09b8b3c72d6e4401b0a67cc2097f35e  usr/lib/x86_64-linux-gnu/pkgconfig/libargon2.pc
+381f22174a8d15852364700d27276d85  usr/share/doc/libargon2-dev/copyright

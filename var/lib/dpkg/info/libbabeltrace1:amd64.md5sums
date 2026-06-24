@@ -1,0 +1,8 @@
+d6dc96d901915c960a6608b05ea9e177  usr/lib/x86_64-linux-gnu/libbabeltrace-ctf-metadata.so.1.0.0
+49e4eed00d269b7ada0db704e2cfc076  usr/lib/x86_64-linux-gnu/libbabeltrace-ctf-text.so.1.0.0
+d8f6c5d81a7d8739d73063e48e90a900  usr/lib/x86_64-linux-gnu/libbabeltrace-ctf.so.1.0.0
+a2ba01121f645bd86043e84a299be958  usr/lib/x86_64-linux-gnu/libbabeltrace-dummy.so.1.0.0
+2985340a10fbeea29bd285ea777cffbc  usr/lib/x86_64-linux-gnu/libbabeltrace-lttng-live.so.1.0.0
+fd22625396a7c4b0707aab7f30777a1b  usr/lib/x86_64-linux-gnu/libbabeltrace.so.1.0.0
+a50c8dd4652447c2266408494b25f4d7  usr/share/doc/libbabeltrace1/changelog.Debian.gz
+41f68ef3fb7b1deb480bd22112eaf0c3  usr/share/doc/libbabeltrace1/copyright

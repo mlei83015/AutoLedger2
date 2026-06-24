@@ -1,0 +1,15 @@
+/.
+/usr
+/usr/include
+/usr/include/argon2.h
+/usr/lib
+/usr/lib/x86_64-linux-gnu
+/usr/lib/x86_64-linux-gnu/libargon2.a
+/usr/lib/x86_64-linux-gnu/pkgconfig
+/usr/lib/x86_64-linux-gnu/pkgconfig/libargon2.pc
+/usr/share
+/usr/share/doc
+/usr/share/doc/libargon2-dev
+/usr/share/doc/libargon2-dev/copyright
+/usr/lib/x86_64-linux-gnu/libargon2.so
+/usr/share/doc/libargon2-dev/changelog.Debian.gz

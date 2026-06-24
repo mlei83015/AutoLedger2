@@ -1,0 +1,12 @@
+93f23802a0b0b10043ada23d7c281f66  usr/include/editline/readline.h
+381b113da22eb9b2585cd3ea247ade16  usr/include/histedit.h
+f42db4b7b51e2dc6bee97417c7d8874a  usr/lib/x86_64-linux-gnu/libedit.a
+f536bdd68f0e0ef6443bed9146a45987  usr/lib/x86_64-linux-gnu/pkgconfig/libedit.pc
+f7af8917847d961cd40ec83a79dea107  usr/share/doc/libedit-dev/copyright
+4d23461a2cc0a41ec5b36123c8a7bfa4  usr/share/doc/libedit-dev/examples/Makefile.am
+1a80e58b3bd2a98d4f88d15462739150  usr/share/doc/libedit-dev/examples/Makefile.in
+945425c5d5846ba7997121e528159bb9  usr/share/doc/libedit-dev/examples/fileman.c
+4604c89af5b768527224db05096ce3c8  usr/share/doc/libedit-dev/examples/fuzz1.c
+a9fa4dec4b8e44e2a945b45b81bdf0bc  usr/share/doc/libedit-dev/examples/tc1.c
+4549daa532ac350fdfa0d538bc45ef70  usr/share/doc/libedit-dev/examples/wtc1.c
+b78e5d987f0b4bb1dac1d099863540a5  usr/share/man/man3/editline.3edit.gz

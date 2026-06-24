@@ -1,0 +1,295 @@
+{
+  "build": "pyh3785b3c_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "boltons >=23.0.0",
+    "conda >=26.1",
+    "libmambapy >=2",
+    "msgpack-python >=1.1.1",
+    "python >=3.10",
+    "requests >=2.28.0,<3.0.0",
+    "zstandard >=0.15"
+  ],
+  "extracted_package_dir": "/opt/conda/pkgs/conda-libmamba-solver-26.3.0-pyh3785b3c_0",
+  "files": [
+    "lib/python3.12/site-packages/conda_libmamba_solver-26.3.0.dist-info/INSTALLER",
+    "lib/python3.12/site-packages/conda_libmamba_solver-26.3.0.dist-info/METADATA",
+    "lib/python3.12/site-packages/conda_libmamba_solver-26.3.0.dist-info/RECORD",
+    "lib/python3.12/site-packages/conda_libmamba_solver-26.3.0.dist-info/REQUESTED",
+    "lib/python3.12/site-packages/conda_libmamba_solver-26.3.0.dist-info/WHEEL",
+    "lib/python3.12/site-packages/conda_libmamba_solver-26.3.0.dist-info/direct_url.json",
+    "lib/python3.12/site-packages/conda_libmamba_solver-26.3.0.dist-info/entry_points.txt",
+    "lib/python3.12/site-packages/conda_libmamba_solver-26.3.0.dist-info/licenses/AUTHORS.md",
+    "lib/python3.12/site-packages/conda_libmamba_solver-26.3.0.dist-info/licenses/LICENSE",
+    "lib/python3.12/site-packages/conda_libmamba_solver/__init__.py",
+    "lib/python3.12/site-packages/conda_libmamba_solver/conda_build_exceptions.py",
+    "lib/python3.12/site-packages/conda_libmamba_solver/exceptions.py",
+    "lib/python3.12/site-packages/conda_libmamba_solver/index.py",
+    "lib/python3.12/site-packages/conda_libmamba_solver/mamba_utils.py",
+    "lib/python3.12/site-packages/conda_libmamba_solver/plugin.py",
+    "lib/python3.12/site-packages/conda_libmamba_solver/repoquery.py",
+    "lib/python3.12/site-packages/conda_libmamba_solver/shards.py",
+    "lib/python3.12/site-packages/conda_libmamba_solver/shards_cache.py",
+    "lib/python3.12/site-packages/conda_libmamba_solver/shards_subset.py",
+    "lib/python3.12/site-packages/conda_libmamba_solver/shards_typing.py",
+    "lib/python3.12/site-packages/conda_libmamba_solver/solver.py",
+    "lib/python3.12/site-packages/conda_libmamba_solver/state.py",
+    "lib/python3.12/site-packages/conda_libmamba_solver/utils.py",
+    "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/__init__.cpython-312.pyc",
+    "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/conda_build_exceptions.cpython-312.pyc",
+    "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/exceptions.cpython-312.pyc",
+    "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/index.cpython-312.pyc",
+    "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/mamba_utils.cpython-312.pyc",
+    "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/plugin.cpython-312.pyc",
+    "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/repoquery.cpython-312.pyc",
+    "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/shards.cpython-312.pyc",
+    "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/shards_cache.cpython-312.pyc",
+    "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/shards_subset.cpython-312.pyc",
+    "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/shards_typing.cpython-312.pyc",
+    "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/solver.cpython-312.pyc",
+    "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/state.cpython-312.pyc",
+    "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/utils.cpython-312.pyc"
+  ],
+  "fn": "conda-libmamba-solver-26.3.0-pyh3785b3c_0.conda",
+  "license": "BSD-3-Clause",
+  "link": {
+    "source": "/opt/conda/pkgs/conda-libmamba-solver-26.3.0-pyh3785b3c_0",
+    "type": 1
+  },
+  "md5": "78ddf9667f525551d7f3085c8141b832",
+  "name": "conda-libmamba-solver",
+  "noarch": "python",
+  "package_tarball_full_path": "/opt/conda/pkgs/conda-libmamba-solver-26.3.0-pyh3785b3c_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "site-packages/conda_libmamba_solver-26.3.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver-26.3.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "4eee3b160c2849c7745a4bb4fb7a7e230a1eafe0ffe5dafc7819aac2e98a570e",
+        "sha256_in_prefix": "4eee3b160c2849c7745a4bb4fb7a7e230a1eafe0ffe5dafc7819aac2e98a570e",
+        "size_in_bytes": 5661
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver-26.3.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "46e351a93e0bd7a97caf7c2fbe3d15fcc5728ea4addc6266820c8779fb2482c7",
+        "sha256_in_prefix": "46e351a93e0bd7a97caf7c2fbe3d15fcc5728ea4addc6266820c8779fb2482c7",
+        "size_in_bytes": 3093
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver-26.3.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver-26.3.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "58b82a17209f9bf2804afe161f2632d0fde933f9bb2792fd936b2474a2e2ac2f",
+        "sha256_in_prefix": "58b82a17209f9bf2804afe161f2632d0fde933f9bb2792fd936b2474a2e2ac2f",
+        "size_in_bytes": 87
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver-26.3.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "d66d61769ee3e553fbb22e7374f18d153e3599638b40208cc078677b4adc7fcf",
+        "sha256_in_prefix": "d66d61769ee3e553fbb22e7374f18d153e3599638b40208cc078677b4adc7fcf",
+        "size_in_bytes": 111
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver-26.3.0.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "24703165ad1fd520140a056ab8e75450e1aa49170ccb3deb9298972f53e5a1cf",
+        "sha256_in_prefix": "24703165ad1fd520140a056ab8e75450e1aa49170ccb3deb9298972f53e5a1cf",
+        "size_in_bytes": 61
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver-26.3.0.dist-info/licenses/AUTHORS.md",
+        "path_type": "hardlink",
+        "sha256": "4f371f5a7059baed620cadf85ccbb9415a37639c0d4364715298050414593231",
+        "sha256_in_prefix": "4f371f5a7059baed620cadf85ccbb9415a37639c0d4364715298050414593231",
+        "size_in_bytes": 494
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver-26.3.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "b3973794ccbf1601c348aee5b4bfe0345c3bcd21dc0dc80a38441b99405febb0",
+        "sha256_in_prefix": "b3973794ccbf1601c348aee5b4bfe0345c3bcd21dc0dc80a38441b99405febb0",
+        "size_in_bytes": 1663
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "12bd7767da49a50275a599daed60568d2daaf9958fe8c6d346f35bb6e13c195b",
+        "sha256_in_prefix": "12bd7767da49a50275a599daed60568d2daaf9958fe8c6d346f35bb6e13c195b",
+        "size_in_bytes": 564
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver/conda_build_exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "b8f73b3ca9fd20df95e38c04a4a7991d9a688e21f6870b9029d07309f64710ad",
+        "sha256_in_prefix": "b8f73b3ca9fd20df95e38c04a4a7991d9a688e21f6870b9029d07309f64710ad",
+        "size_in_bytes": 1396
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "02a1129199a1bde44ac547d14e8f9048f11615bd4321e5fa5bcfb0619f6a86f3",
+        "sha256_in_prefix": "02a1129199a1bde44ac547d14e8f9048f11615bd4321e5fa5bcfb0619f6a86f3",
+        "size_in_bytes": 485
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver/index.py",
+        "path_type": "hardlink",
+        "sha256": "5675d6acda8cd6a71c892d14eeadb9049b44bf89b7e9147680f9769ca409ba53",
+        "sha256_in_prefix": "5675d6acda8cd6a71c892d14eeadb9049b44bf89b7e9147680f9769ca409ba53",
+        "size_in_bytes": 32726
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver/mamba_utils.py",
+        "path_type": "hardlink",
+        "sha256": "6962fe217a8fc7d6a46e493b8e039e2608e177360e059aa5b84cab47d2c9c421",
+        "sha256_in_prefix": "6962fe217a8fc7d6a46e493b8e039e2608e177360e059aa5b84cab47d2c9c421",
+        "size_in_bytes": 6879
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver/plugin.py",
+        "path_type": "hardlink",
+        "sha256": "fcfe8d5308a5eaf4c4b793e9d639bdaa42949aae2aa2ee6f78f05d7c6fc8d805",
+        "sha256_in_prefix": "fcfe8d5308a5eaf4c4b793e9d639bdaa42949aae2aa2ee6f78f05d7c6fc8d805",
+        "size_in_bytes": 1149
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver/repoquery.py",
+        "path_type": "hardlink",
+        "sha256": "d88af30c171f78ce86abbbcdd1f92624de5329630cf13befa5d1f57486e139ff",
+        "sha256_in_prefix": "d88af30c171f78ce86abbbcdd1f92624de5329630cf13befa5d1f57486e139ff",
+        "size_in_bytes": 7610
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver/shards.py",
+        "path_type": "hardlink",
+        "sha256": "c796c172f320964da3bfc8751694bd2f825a787a014539ced9cf7928740c96a1",
+        "sha256_in_prefix": "c796c172f320964da3bfc8751694bd2f825a787a014539ced9cf7928740c96a1",
+        "size_in_bytes": 28379
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver/shards_cache.py",
+        "path_type": "hardlink",
+        "sha256": "de3f637de0b0b7d988df094e71be2c2a9c0a98953fad0c3655a5b02d2f3f8837",
+        "sha256_in_prefix": "de3f637de0b0b7d988df094e71be2c2a9c0a98953fad0c3655a5b02d2f3f8837",
+        "size_in_bytes": 6498
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver/shards_subset.py",
+        "path_type": "hardlink",
+        "sha256": "ec2345fb85ff3529e15def91df23f825376f292af7947d4868df61b546be63c4",
+        "sha256_in_prefix": "ec2345fb85ff3529e15def91df23f825376f292af7947d4868df61b546be63c4",
+        "size_in_bytes": 26312
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver/shards_typing.py",
+        "path_type": "hardlink",
+        "sha256": "c7178e4336fd9ea93480df1b272af46e133b237d26937455a72f357c18120035",
+        "sha256_in_prefix": "c7178e4336fd9ea93480df1b272af46e133b237d26937455a72f357c18120035",
+        "size_in_bytes": 1574
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver/solver.py",
+        "path_type": "hardlink",
+        "sha256": "da274baaabbe3e92eef29349cd5dbb631c331347d7175b0ecad73e72f55ecca6",
+        "sha256_in_prefix": "da274baaabbe3e92eef29349cd5dbb631c331347d7175b0ecad73e72f55ecca6",
+        "size_in_bytes": 47468
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver/state.py",
+        "path_type": "hardlink",
+        "sha256": "04f5adf0eef4e80ae5281b6e991b8624d90edd93452330378fe4dc5f63f39515",
+        "sha256_in_prefix": "04f5adf0eef4e80ae5281b6e991b8624d90edd93452330378fe4dc5f63f39515",
+        "size_in_bytes": 33572
+      },
+      {
+        "_path": "site-packages/conda_libmamba_solver/utils.py",
+        "path_type": "hardlink",
+        "sha256": "428a2b69fa6eaad05b9f860f8668e9ac07a522ca7ed9222703ce33d10873b56d",
+        "sha256_in_prefix": "428a2b69fa6eaad05b9f860f8668e9ac07a522ca7ed9222703ce33d10873b56d",
+        "size_in_bytes": 3833
+      },
+      {
+        "_path": "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/__init__.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/conda_build_exceptions.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/exceptions.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/index.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/mamba_utils.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/plugin.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/repoquery.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/shards.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/shards_cache.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/shards_subset.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/shards_typing.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/solver.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/state.cpython-312.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.12/site-packages/conda_libmamba_solver/__pycache__/utils.cpython-312.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "e0bdb680e92d8c303c8cc53fc4260ba4733edcccecb942bd7fa8f032e95d865b",
+  "size": 57411,
+  "subdir": "noarch",
+  "timestamp": 1772751959000,
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/conda-libmamba-solver-26.3.0-pyh3785b3c_0.conda",
+  "version": "26.3.0"
+}

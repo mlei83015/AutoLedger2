@@ -1,0 +1,12 @@
+8cd43ece7bda63a07acc9c538de79fdc  usr/bin/asan_symbolize-18
+47dcea28d55edef54c7b78ed608c793f  usr/lib/llvm-18/bin/clang
+dbff8b16d227df59662716d6886a89f6  usr/lib/llvm-18/lib/cmake/clang/AddClang.cmake
+7f97d47ee494f31ae3b8e55579508157  usr/lib/llvm-18/lib/cmake/clang/ClangConfig.cmake
+1e6b8f61a74bb4c80bf22e0d4f3a2b8f  usr/lib/llvm-18/lib/cmake/clang/ClangConfigVersion.cmake
+4b362ff3c1ba9889aec0ac82e56e504a  usr/lib/llvm-18/lib/cmake/clang/ClangTargets-relwithdebinfo.cmake
+55c336065260b39f8de337001302c9d6  usr/lib/llvm-18/lib/cmake/clang/ClangTargets.cmake
+6a2bfdd8f1c40b1ce86f73e832dd8654  usr/lib/llvm-18/share/clang/bash-autocomplete.sh
+2710ed095bae1c2b447a92dde3b77968  usr/share/doc/clang-18/TODO.Debian
+ec6f7011b45cef66cfdff004963c6bb2  usr/share/doc/clang-18/copyright
+dc3d169058dc4b9cde3a7ef057c11211  usr/share/lintian/overrides/clang-18
+314be6bda062d25f2b4a5405bf7f58a6  usr/share/man/man1/clang-18.1.gz

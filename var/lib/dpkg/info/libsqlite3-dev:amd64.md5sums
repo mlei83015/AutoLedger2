@@ -1,0 +1,5 @@
+387c2ebf8203a6f1915787d8a4225cb7  usr/include/sqlite3.h
+f2686f8ac55c3975ac6b39238a2f3e8e  usr/include/sqlite3ext.h
+654796f3f47b74873d7ed0ae117922b2  usr/lib/x86_64-linux-gnu/libsqlite3.a
+852b263afa04424f95c04cbfb2ab5a21  usr/lib/x86_64-linux-gnu/pkgconfig/sqlite3.pc
+01faf2e48694130a44b54c0bf2789b64  usr/share/doc/libsqlite3-dev/copyright

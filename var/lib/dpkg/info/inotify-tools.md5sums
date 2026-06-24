@@ -1,0 +1,7 @@
+05746d9eab9bf10e1fcf7b8e8d2232f6  usr/bin/fsnotifywait
+f6653da031984f817d9a32b4b20cdd02  usr/bin/fsnotifywatch
+a13167647982b65e90905391c8ba43fe  usr/bin/inotifywait
+a3542e04bf677b8b5255e5bac8756fb8  usr/bin/inotifywatch
+a20641f30fea4eaa16a121f390d0b1ef  usr/share/doc/inotify-tools/copyright
+dbf068a28951d858c761a1918d52e317  usr/share/man/man1/inotifywait.1.gz
+4b0b7a37ee79cc7b67d29351b2c5fbb4  usr/share/man/man1/inotifywatch.1.gz

@@ -1,0 +1,13 @@
+74e7c3aadc682a15c54243f6f2a9f141  usr/bin/gpgrt-config
+d6b32dc127d62f325cca31a586079693  usr/include/x86_64-linux-gnu/gpg-error.h
+d6b32dc127d62f325cca31a586079693  usr/include/x86_64-linux-gnu/gpgrt.h
+096cea9b2a6aedba1fbab32c89cb24a1  usr/lib/x86_64-linux-gnu/libgpg-error.a
+cf8b39c45805c4bde7ea72a5711cb782  usr/lib/x86_64-linux-gnu/pkgconfig/gpg-error.pc
+b312e1d1ae3f9c1aa82820b738ca2f5a  usr/share/aclocal/gpg-error.m4
+8700bf1d40d372ff16523a46a7aae47e  usr/share/aclocal/gpgrt.m4
+7efa3d4960ce45f70ff38e3204413009  usr/share/doc/libgpg-error-dev/TODO.Debian
+cb11d44ca7efd283da1126f10bb90b2a  usr/share/doc/libgpg-error-dev/copyright
+2026950213fc896bfe977038e69112a3  usr/share/doc/libgpg-error-dev/errorref.txt.gz
+22cf2447235803c25c0217aee87ad717  usr/share/info/gpgrt.info.gz
+44e5ae8fdd7a1fe44f2d24a9260654d1  usr/share/lintian/overrides/libgpg-error-dev
+b194aac6508eaac98f891704bb8d537e  usr/share/man/man1/gpgrt-config.1.gz

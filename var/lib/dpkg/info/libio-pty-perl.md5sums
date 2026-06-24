@@ -1,0 +1,10 @@
+a17a44d6b59ccacf3559d6cc3387278d  usr/lib/x86_64-linux-gnu/perl5/5.38/IO/Pty.pm
+c95ebd4fa972c85fa5bf497154d8e9b7  usr/lib/x86_64-linux-gnu/perl5/5.38/IO/Tty.pm
+17cef4abfb56e531c6d9e2b93933cde6  usr/lib/x86_64-linux-gnu/perl5/5.38/IO/Tty/Constant.pm
+7f4b34e0f6ece0889975de9f57691608  usr/lib/x86_64-linux-gnu/perl5/5.38/auto/IO/Tty/Tty.so
+62e0f09d5081e09d29974be59ec033c7  usr/share/doc/libio-pty-perl/changelog.Debian.gz
+4d93ef2c8e014f8c503b8c5e9ee3c07a  usr/share/doc/libio-pty-perl/copyright
+8fa67cc98d1548bec76b626416443680  usr/share/doc/libio-pty-perl/examples/try
+fd5d88dd300964e04742e750299f6518  usr/share/man/man3/IO::Pty.3pm.gz
+25377707a4eaa94d342197bce9283a04  usr/share/man/man3/IO::Tty.3pm.gz
+7c762b267a610a1624fa9a33a64995fe  usr/share/man/man3/IO::Tty::Constant.3pm.gz

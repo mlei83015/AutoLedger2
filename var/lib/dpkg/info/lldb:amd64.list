@@ -1,0 +1,17 @@
+/.
+/usr
+/usr/bin
+/usr/share
+/usr/share/doc
+/usr/share/doc/lldb
+/usr/share/doc/lldb/changelog.gz
+/usr/share/doc/lldb/copyright
+/usr/share/lintian
+/usr/share/lintian/overrides
+/usr/share/lintian/overrides/lldb
+/usr/share/man
+/usr/share/man/man1
+/usr/bin/lldb
+/usr/bin/lldb-argdumper
+/usr/bin/lldb-server
+/usr/share/man/man1/lldb.1.gz

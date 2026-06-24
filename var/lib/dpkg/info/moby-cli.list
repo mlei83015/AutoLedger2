@@ -1,0 +1,8 @@
+/.
+/usr
+/usr/bin
+/usr/bin/docker
+/usr/share
+/usr/share/doc
+/usr/share/doc/moby-cli
+/usr/share/doc/moby-cli/changelog.Debian.gz

@@ -1,0 +1,5 @@
+8f638911515d6a516d98207751715c32  usr/bin/dockerd
+a17fd981cc793dc82ed885e22f99e4d1  usr/lib/systemd/system/docker.service
+eb8de340991a508394ec0ad9f11ffaae  usr/lib/systemd/system/docker.socket
+0a941057272d13451a37453129f8a41c  usr/libexec/docker/docker-proxy
+6e78e2cc40e15c73c31933621c11314d  usr/share/doc/moby-engine/changelog.Debian.gz

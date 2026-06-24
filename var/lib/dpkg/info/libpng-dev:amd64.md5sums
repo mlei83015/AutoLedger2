@@ -1,0 +1,14 @@
+03e964a4c2ec5940bcbddb7d3121625a  usr/bin/libpng16-config
+2fcd0132bf1ebafcc5275a3c365eba0d  usr/include/libpng16/png.h
+8ecddbba4249b69243f9b40541696a5e  usr/include/libpng16/pngconf.h
+b588f5d95e64ec453f265c83fd4138b5  usr/include/libpng16/pnglibconf.h
+4ec9a15083d6c780ce62ff9ce4505dce  usr/lib/x86_64-linux-gnu/libpng16.a
+0944dee30cc98a416a28bd5417027e5a  usr/lib/x86_64-linux-gnu/pkgconfig/libpng16.pc
+c8ef29803adadbb0cad760e71b2310e1  usr/share/doc/libpng-dev/copyright
+b79d653b2084d8f6d84e965d79e2ff75  usr/share/doc/libpng-dev/examples/example.c
+da6cbd119914c3d448173bd7c91d2894  usr/share/doc/libpng-dev/examples/pngtest.c
+0820b3d0b5d610f439164cac2dab1733  usr/share/doc/libpng-dev/examples/pngtest.png
+7e7fd23edb110c878c79eb0143f4298a  usr/share/man/man1/libpng16-config.1.gz
+d3160f81e736796e2125f52d54e6c4b8  usr/share/man/man3/libpng.3.gz
+7468044348af5b24bc03d80af2ae2aaf  usr/share/man/man3/libpngpf.3.gz
+e15a3ec511b88e8ea382af258ef9e335  usr/share/man/man5/png.5.gz

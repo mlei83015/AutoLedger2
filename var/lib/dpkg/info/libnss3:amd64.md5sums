@@ -1,0 +1,16 @@
+e2e0dfe936476e462090979e8965dce4  usr/lib/x86_64-linux-gnu/libfreebl3.chk
+d5662f87ba601906d59485c6564ab4e9  usr/lib/x86_64-linux-gnu/libfreebl3.so
+79de5982a23497488a722ffc0be1f3ae  usr/lib/x86_64-linux-gnu/libfreeblpriv3.chk
+a61b16347ac492384c68990653022aef  usr/lib/x86_64-linux-gnu/libfreeblpriv3.so
+2595479691d994310794be50dcf5222e  usr/lib/x86_64-linux-gnu/libnss3.so
+4d7ebf79040a81450ab8cf55eedb2d42  usr/lib/x86_64-linux-gnu/libnssckbi.so
+149c2afb59fc9217bddfcf1d6a5d850c  usr/lib/x86_64-linux-gnu/libnssdbm3.chk
+3f2980a90d17b23797476eea21d10fba  usr/lib/x86_64-linux-gnu/libnssdbm3.so
+6af769a539a4cb23af9de4ffe0acb17c  usr/lib/x86_64-linux-gnu/libnssutil3.so
+8b5455f9b86c4c28b8997190224d2084  usr/lib/x86_64-linux-gnu/libsmime3.so
+0d2af196ab13fa46627c37cfd70cae34  usr/lib/x86_64-linux-gnu/libsoftokn3.chk
+e150465913fb07aff2dbfa264b95f7e2  usr/lib/x86_64-linux-gnu/libsoftokn3.so
+858ad160dbdc2dae727a665e624a69f2  usr/lib/x86_64-linux-gnu/libssl3.so
+79e40e8d59713cf0c0fca0c7f2baab5d  usr/share/doc/libnss3/changelog.Debian.gz
+a0a372af040e2050034088026cd65cf2  usr/share/doc/libnss3/copyright
+67da7a6e29f8912f7961118646d6bf65  usr/share/lintian/overrides/libnss3

@@ -1,0 +1,13 @@
+/.
+/usr
+/usr/bin
+/usr/bin/xtail
+/usr/share
+/usr/share/doc
+/usr/share/doc/xtail
+/usr/share/doc/xtail/README
+/usr/share/doc/xtail/changelog.Debian.gz
+/usr/share/doc/xtail/copyright
+/usr/share/man
+/usr/share/man/man1
+/usr/share/man/man1/xtail.1.gz

@@ -1,0 +1,35 @@
+2026-06-24 04:39:16.039 [warning] /home/codespace/.ssh/config: ENOENT: no such file or directory, open '/home/codespace/.ssh/config'
+2026-06-24 04:39:16.039 [info] [Activation] Extension version: 0.150.0
+2026-06-24 04:39:16.701 [info] [Authentication] Creating hub for .com
+2026-06-24 04:39:17.352 [info] [Activation] Registering built in git provider.
+2026-06-24 04:39:17.353 [info] [Activation] Looking for git repository
+2026-06-24 04:39:17.353 [info] [Activation] Found 0 repositories during activation
+2026-06-24 04:39:17.353 [info] [Activation] Git repository found, initializing review manager and pr tree view.
+2026-06-24 04:39:17.377 [info] [GitAPI] Registering git provider
+2026-06-24 04:39:17.377 [info] [Review+0] Validate state in progress
+2026-06-24 04:39:17.377 [info] [Review+0] Validating state...
+2026-06-24 04:39:17.637 [info] [FolderRepositoryManager+0] Found GitHub remote for folder /workspaces/AutoLedger2
+2026-06-24 04:39:17.655 [info] [Activation] Repo state for file:///workspaces/AutoLedger2 changed.
+2026-06-24 04:39:17.655 [info] [Activation] Repo file:///workspaces/AutoLedger2 has already been setup.
+2026-06-24 04:39:17.888 [info] [GitPostCommitCommands] Trying to register post commit commands.
+2026-06-24 04:39:17.888 [info] [GitPostCommitCommands] GitHub remote(s) found, registering post commit commands.
+2026-06-24 04:39:18.536 [info] [FolderRepositoryManager+0] Trying to use globalState for assignableUsers.
+2026-06-24 04:39:18.537 [info] [FolderRepositoryManager+0] First activation: associating local branches with PRs
+2026-06-24 04:39:18.725 [info] [Review+0] No matching pull request metadata found locally for current branch main
+2026-06-24 04:39:19.491 [info] [FolderRepositoryManager+0] GlobalState does not exist for assignableUsers.
+2026-06-24 04:39:19.972 [info] [FolderRepositoryManager+0] Branch association complete: 0 branches associated with PRs
+2026-06-24 04:39:19.974 [info] [Review+0] No matching pull request metadata found on GitHub for current branch main
+2026-06-24 04:40:17.581 [info] [GitPostCommitCommands] Looking for remote. Comparing 1 local repo remotes with 1 GitHub repositories.
+2026-06-24 04:40:17.581 [info] [GitPostCommitCommands] Found a repo when getting post commit commands.
+2026-06-24 04:40:17.581 [info] [GitPostCommitCommands] Looking for remote. Comparing 1 local repo remotes with 1 GitHub repositories.
+2026-06-24 04:40:17.581 [info] [GitPostCommitCommands] Found a repo when getting post commit commands.
+2026-06-24 04:40:47.291 [info] [Review+0] Validate state in progress
+2026-06-24 04:40:47.291 [info] [Review+0] Validating state...
+2026-06-24 04:40:49.235 [info] [FolderRepositoryManager+0] Found GitHub remote for folder /workspaces/AutoLedger2
+2026-06-24 04:40:49.240 [info] [FolderRepositoryManager+0] Using in-memory cached assignable users.
+2026-06-24 04:40:49.378 [info] [Review+0] No matching pull request metadata found locally for current branch main
+2026-06-24 04:40:51.079 [info] [Review+0] No matching pull request metadata found on GitHub for current branch main
+2026-06-24 04:41:54.967 [info] [GitPostCommitCommands] Looking for remote. Comparing 1 local repo remotes with 1 GitHub repositories.
+2026-06-24 04:41:54.967 [info] [GitPostCommitCommands] Found a repo when getting post commit commands.
+2026-06-24 04:41:54.967 [info] [GitPostCommitCommands] Looking for remote. Comparing 1 local repo remotes with 1 GitHub repositories.
+2026-06-24 04:41:54.967 [info] [GitPostCommitCommands] Found a repo when getting post commit commands.
